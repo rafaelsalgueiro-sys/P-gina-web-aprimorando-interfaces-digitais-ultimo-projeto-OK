@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rafael Ramires | Navalha & Estilo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <div>
+        <h1>Navalha & Estilo</h1>
+        <p>Dicas de cortes, barbearia e cuidados masculinos</p>
+      </div>
+      <button id="btnModoEscuro" onclick="alternarModoEscuro()">🌙 Modo Escuro</button>
+    </div>
+  </header>
+
+  <main class="posts-container">
+    <!-- Post 1 -->
+    <article class="card">
+      <div class="icone-post">✂️</div>
+      <h2>Meu primeiro post</h2>
+      <p class="autor">Por: Rafael Ramires</p>
+      <p class="texto-post">
+        Boas-vindas ao meu novo blog! Aqui vou compartilhar dicas de cortes, barbearia e cuidados masculinos do dia a dia.
+      </p>
+
+      <div class="espaco-imagem">
+        <img 
+          src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80" 
+          alt="Barbeiro fazendo a barba com navalha"
+          onerror="this.src='barbearia.jpg'"
+        >
+      </div>
+
+      <div class="reacoes">
+        <button class="btn-reacao" onclick="curtir(this)">❤️ <span>0</span></button>
+        <button class="btn-reacao" onclick="curtir(this)">🔥 <span>0</span></button>
+      </div>
+    </article>
+
+    <!-- Post 2 -->
+    <article class="card">
+      <div class="icone-post">💈</div>
+      <h2>A evolução das navalhas</h2>
+      <p class="autor">Por: Rafael Ramires</p>
+      <p class="texto-post">
+        Das tradicionais navalhas de lâmina fixa até os modelos modernos de alta precisão, a arte de barbear se transformou com a tecnologia.
+      </p>
+
+      <div class="espaco-imagem">
+        <img 
+          src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=600&q=80" 
+          alt="Navalha e ferramentas de barbearia"
+        >
+      </div>
+
+      <p class="fonte">Fonte: <a href="#">História do Corte</a></p>
+
+      <div class="reacoes">
+        <button class="btn-reacao" onclick="curtir(this)">❤️ <span>0</span></button>
+        <button class="btn-reacao" onclick="curtir(this)">🔥 <span>0</span></button>
+      </div>
+    </article>
+
+    <!-- Post 3 -->
+    <article class="card">
+      <div class="icone-post">🧴</div>
+      <h2>Como funciona a pomada matte</h2>
+      <p class="autor">Por: Rafael Ramires</p>
+      <p class="texto-post">
+        Os finalizadores foscos revolucionaram o penteado masculino, permitindo fixação firme sem aquele aspecto oleoso ou molhado.
+      </p>
+
+      <div class="espaco-imagem">
+        <img 
+          src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80" 
+          alt="Corte de cabelo masculino finalizado"
+        >
+      </div>
+
+      <p class="fonte">Fonte: <a href="#">Guia de Produtos</a></p>
+
+      <div class="reacoes">
+        <button class="btn-reacao" onclick="curtir(this)">❤️ <span>0</span></button>
+        <button class="btn-reacao" onclick="curtir(this)">🔥 <span>0</span></button>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Navalha & Estilo — Desenvolvido por Rafael Ramires</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
